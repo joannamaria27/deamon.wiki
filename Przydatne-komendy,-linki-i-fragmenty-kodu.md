@@ -7,3 +7,5 @@ tail -f /var/log/syslog
 //[C] konwersja z char[] do float
 https://www.matematyka.pl/318909.html
 https://stackoverflow.com/questions/10605653/converting-char-to-float-or-double
+
+https://www.linuxquestions.org/questions/programming-9/how-to-use-sigusr1-and-sigusr2-391489/
