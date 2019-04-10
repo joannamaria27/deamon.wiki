@@ -1,3 +1,63 @@
+Tworzenie pierwszego elementu listy
+
+Elementy listy są tworzone dynamicznie, wiec należy je tworzyć za pomocą polecenia malloc. Pierwszy węzeł listy jest jednocześnie ostatnim, więc jego next jest ustawiany na NULL.
+
+list_elem *first = malloc(sizeof(list_elem));
+
+first->val = 123;
+
+first->next = NULL;
+
+Iteracja po elementach listy
+
+Mając pierwszy element listy można łatwo przeliterować po jej wszystkich elementach: należy przechodzić do kolejnego elementu po wskaźniku next do momentu napotkania węzła z wartością next równą NULL.
+
+void print_list(list_elem *first) {
+    while (first != NULL) {
+        printf("> %d\n", first->val);
+        first = first->next;
+    }
+}
+
+Dodawanie elementu na koniec listy
+
+Aby dodać element na koniec listy, mając podany jej pierwszy element, należy:
+
+    przeiterować po liście do jej ostatniego elementu;
+    stworzyć nowy element;
+    podpiąć nowy element do dotychczasowego elementu ostatniego.
+
+void add_to_list(long val, list_elem *elem) {
+    while (elem->next != NULL)
+        elem = elem->next;
+
+    list_elem *newelem = malloc(sizeof(list_elem));
+    newelem->val = val;
+    newelem->next = NULL;
+    elem->next = newelem;
+}
+
+Usuwanie pierwszego elementu listy
+
+Powyższe funkcje otrzymują wskaźnik na pierwszy element listy, jednak nie muszą modyfikować jego wartości. Czasami taka sytuacja jest jednak potrzebna, np. pisząc funkcję usuwającą pierwszy element listy chcemy, aby podany wskaźnik na pierwszy element został zaktualizowany (czyli aby modyfikacja parametru była widoczna na zewnątrz funkcji). W tym celu do funkcji należy przekazać wskaźnik na wskaźnik:
+
+void remove_first(list_elem **first)
+{
+    list_elem *pom = *first;
+    if (pom == NULL) return; // w wypadku pustej listy
+    *first = (*first)->next; // to samo co *first = pom->next;
+    free(pom);
+}
+
+Jest to z pozoru niejasne, ale sytuacja wygląda tak samo, jak w przypadku przekazania przez wskaźnik każdej innej zmiennej (np. zmiennej całkowitej do polecenia scanf): do funkcji należy przekazać adres na zmienną wskaźnikową (operator &), a w środku funkcji odczytać wartość pod tym adresem (operator *). Powyższa funkcja może być użyta tak:
+
+list_elem *first = ...
+...
+remove_first(&first);
+
+
+
+
 #include <stdio.h>
 
 #include <stdlib.h>
