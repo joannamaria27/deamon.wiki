@@ -20,3 +20,5 @@ http://students.mimuw.edu.pl/SO/Linux/Temat06/write_nowe.html
 http://students.mimuw.edu.pl/SO/Linux/Temat06/open.html
 
 http://read.pudn.com/downloads30/sourcecode/windows/network/95478/A%20Simple%20socket%20example/readdir.c__.htm
+
+https://c-for-dummies.com/blog/?p=3004 - data modyfikacji pliku
