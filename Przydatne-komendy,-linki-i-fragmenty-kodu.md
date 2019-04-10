@@ -25,3 +25,4 @@ https://c-for-dummies.com/blog/?p=3004 - data modyfikacji pliku
 
 
 https://4programmers.net/Forum/C_i_C++/289018-daemon_synchronizujacy_dwa_katalogi
+https://github.com/Arquanite/demon
