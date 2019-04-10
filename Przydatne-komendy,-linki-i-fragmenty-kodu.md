@@ -13,3 +13,4 @@ https://www.linuxquestions.org/questions/programming-9/how-to-use-sigusr1-and-si
 https://www.learn-c.org/en/Linked_lists
 
 https://stackoverflow.com/questions/6168636/how-to-trigger-sigusr1-and-sigusr2
+https://docs.mongodb.com/manual/tutorial/rotate-log-files/
