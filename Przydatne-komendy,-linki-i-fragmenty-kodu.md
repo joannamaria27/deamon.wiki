@@ -15,4 +15,6 @@ https://www.learn-c.org/en/Linked_lists
 https://stackoverflow.com/questions/6168636/how-to-trigger-sigusr1-and-sigusr2
 https://docs.mongodb.com/manual/tutorial/rotate-log-files/
 
+http://students.mimuw.edu.pl/SO/Linux/Temat06/write_nowe.html
+
 http://students.mimuw.edu.pl/SO/Linux/Temat06/open.html
