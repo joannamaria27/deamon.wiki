@@ -25,6 +25,7 @@ http://read.pudn.com/downloads30/sourcecode/windows/network/95478/A%20Simple%20s
 
 https://c-for-dummies.com/blog/?p=3004 - data modyfikacji pliku
 
-
 https://4programmers.net/Forum/C_i_C++/289018-daemon_synchronizujacy_dwa_katalogi
 https://github.com/Arquanite/demon
+
+https://stackoverflow.com/questions/2668104/what-does-it-mean-regular-file-according-to-s-isreg-c-c » Czy zwykły plik
