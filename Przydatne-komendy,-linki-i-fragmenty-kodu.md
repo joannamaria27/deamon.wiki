@@ -25,6 +25,8 @@ http://read.pudn.com/downloads30/sourcecode/windows/network/95478/A%20Simple%20s
 
 https://c-for-dummies.com/blog/?p=3004 - data modyfikacji pliku
 
+https://cboard.cprogramming.com/c-programming/142406-get-last-modified-date-time.html - data modyfikacji
+
 https://4programmers.net/Forum/C_i_C++/289018-daemon_synchronizujacy_dwa_katalogi
 https://github.com/Arquanite/demon
 
